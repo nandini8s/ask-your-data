@@ -17,3 +17,5 @@ htmlcov/
 # Generated local database and live evaluation results
 campus.db
 evals/results_*.jsonl
+# Streamlit deployment secrets
+.streamlit/secrets.toml
