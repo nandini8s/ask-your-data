@@ -253,7 +253,7 @@ def test_api_failures_are_classified_without_exposing_details(monkeypatch):
 
     class BrokenCompletions:
         def create(self, **kwargs):
-            raise RateLimitError("secret detail", request=None, body=None)
+            raise RateLimitError("secret detail", request=SimpleNamespace(headers={}), body=None)
 
     client = SimpleNamespace(chat=SimpleNamespace(completions=BrokenCompletions()))
     result = run_loop("question", client=client)
