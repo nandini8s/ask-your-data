@@ -1,7 +1,19 @@
+# Secrets and local configuration
 .env
+
+# Python environments and generated files
+.venv/
 venv/
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local IDE and operating-system files
 .DS_Store
-campus.db
 .vscode/
+
+# Generated local database and live evaluation results
+campus.db
 evals/results_*.jsonl
