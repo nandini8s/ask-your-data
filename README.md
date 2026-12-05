@@ -204,11 +204,11 @@ ask-your-data/
 │   ├── questions.json
 │   ├── scoring.py
 │   └── README.md
+├── archive/experiments/day1/  # preserved early agent experiments
 ├── scripts/
 │   ├── list_models.py
 │   ├── manual_tool_smoke.py
 │   └── ping_api.py
-├── scratch/day1/              # archived early experiments
 ├── tests/
 │   └── test_production_safety.py
 ├── .env.example
