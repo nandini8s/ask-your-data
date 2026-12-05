@@ -173,6 +173,18 @@ python -m pip install -r requirements-dev.txt
 python -m pytest -q
 ```
 
+To run the optional interactive smoke check against your generated local database:
+
+```bash
+python scripts/manual_tool_smoke.py
+```
+
+To check the reference SQL independently:
+
+```bash
+python check_gold.py
+```
+
 ## Example questions
 
 - How many readings are in the database?
@@ -186,14 +198,23 @@ python -m pytest -q
 
 ```text
 ask-your-data/
+├── .github/workflows/tests.yml
+├── docs/engineering-notes.md
 ├── evals/
 │   ├── questions.json
 │   ├── scoring.py
 │   └── README.md
+├── scripts/
+│   ├── list_models.py
+│   ├── manual_tool_smoke.py
+│   └── ping_api.py
+├── scratch/day1/              # archived early experiments
 ├── tests/
 │   └── test_production_safety.py
 ├── .env.example
 ├── .gitignore
+├── check_gold.py
+├── evals.json                 # compatibility copy of the question set
 ├── loop.py
 ├── make_db.py
 ├── requirements.txt
