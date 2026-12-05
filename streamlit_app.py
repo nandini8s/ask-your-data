@@ -49,9 +49,14 @@ def _render_tool_trace(result, key):
                 st.code(str(call["result"]), language="text")
 
 
-st.set_page_config(page_title="Campus Electricity AI Agent")
-st.title("Campus Electricity AI Agent")
-st.write("Ask questions about campus electricity consumption.")
+st.set_page_config(page_title="Ask Your Data", page_icon="📊", layout="centered")
+st.title("Ask Your Data")
+st.caption("A Gemini-powered data analyst agent")
+st.write(
+    "Ask questions about the synthetic campus electricity dataset in plain English. "
+    "The agent inspects the SQLite schema, calls read-only SQL tools, and explains the results."
+)
+st.info("This project uses locally generated synthetic campus data, not live institutional records.")
 
 if "conversation" not in st.session_state:
     st.session_state.conversation = []
