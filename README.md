@@ -213,6 +213,7 @@ ask-your-data/
 │   └── test_production_safety.py
 ├── .env.example
 ├── .gitignore
+├── pytest.ini
 ├── check_gold.py
 ├── evals.json                 # compatibility copy of the question set
 ├── loop.py
